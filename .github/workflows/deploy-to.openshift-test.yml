@@ -47,6 +47,9 @@ on:
         required: true
         default: "latest"
 
+permissions:
+  contents: read
+
 jobs:
   deploy-test:
     name: Deploy to OpenShift TEST

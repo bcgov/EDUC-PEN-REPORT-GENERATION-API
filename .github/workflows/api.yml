@@ -20,6 +20,9 @@ on:
       - 'api/src/**'
       - 'api/tests/unit/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
 
